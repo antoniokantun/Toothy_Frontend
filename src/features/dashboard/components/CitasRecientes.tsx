@@ -29,7 +29,7 @@ export const CitasRecientes = () => {
 
     return (
         <Card title="Citas de Hoy" className="shadow-sm h-full">
-            <DataTable value={citasHoy} paginator rows={5} rowsPerPageOptions={[5, 10, 25, 50]} className="text-sm">
+            <DataTable value={citasHoy} paginator rows={5} rowsPerPageOptions={[5, 10, 25]} className="text-sm">
                 <Column field="hora" header="Hora" sortable />
                 <Column field="paciente" header="Paciente" />
                 <Column field="tratamiento" header="Tratamiento" />

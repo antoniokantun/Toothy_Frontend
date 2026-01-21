@@ -1,4 +1,4 @@
-import { LayoutDashboard, Calendar, Users, Stethoscope, Briefcase, Settings } from "lucide-react";
+import { LayoutDashboard, Calendar, Users, ContactRound, Stethoscope, Briefcase, Settings } from "lucide-react";
 
 export interface MenuItem {
     path: string;
@@ -8,6 +8,7 @@ export interface MenuItem {
 
 export const menuItems: MenuItem[] = [
     { path: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
+    { path: '/leads', label: 'Leads', icon: ContactRound },
     { path: '/citas', label: 'Citas', icon: Calendar },
     { path: '/pacientes', label: 'Pacientes', icon: Users },
     { path: '/odontologos', label: 'Odontólogos', icon: Stethoscope },

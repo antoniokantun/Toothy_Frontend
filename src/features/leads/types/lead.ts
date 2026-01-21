@@ -5,11 +5,6 @@ export interface Lead {
     correoElectronico: string;
     telefono: string;
     fechaSolicitud: string;
-    estado: number;
+    estado: string;
     notas: string;
-    CreatedAt: string;
-    UpdatedAt: string;
 }
-
-export type LeadEstado = 'Nuevo' | 'Contactado' | 'Convertido' | 'Descartado';
-

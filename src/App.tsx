@@ -7,6 +7,7 @@ import { PacientesPage } from './features/pacientes/pages/PacientesPage';
 import { OdontologosPage } from './features/odontologos/pages/OdontologosPage';
 import { TratamientosPage } from './features/tratamientos/pages/TratamientosPage';
 import { ConfiguracionPage } from './features/configuracion/pages/ConfiguracionPage';
+import { LeadsPage } from './features/leads/pages/LeadsPage';
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
           <Route path="odontologos" element={<OdontologosPage />} />
           <Route path="tratamientos" element={<TratamientosPage />} />
           <Route path="configuracion" element={<ConfiguracionPage />} />
+          <Route path="leads" element={<LeadsPage />} />
         </Route>
       </Routes>
     </BrowserRouter>
